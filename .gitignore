@@ -20,3 +20,5 @@ temp-allure-results/
 
 # Logs and databases
 *.log
+
+*.code-workspace
